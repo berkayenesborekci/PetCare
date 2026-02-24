@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# SQLite
+*.db-shm
+*.db-wal
+
+# NuGet
+packages/
+*.nupkg
+
+# Others
+*.log
+*.tmp
+*.suo
+*.user
+*.pdb
+.idea/
